@@ -1,10 +1,10 @@
 // Statue Wars service worker: keeps the game openable offline and never lets a
 // failed fetch break a launch.
-const CACHE = 'statue-wars-v3';
+const CACHE = 'statue-wars-v4';
 const SHELL = [
   './',
   './index.html',
-  './manifest-v2.webmanifest',
+  './manifest-v3.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
